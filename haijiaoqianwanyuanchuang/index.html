@@ -1,0 +1,966 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角千万原创免费观看视频_原创短剧在线播放_海角社区精选</title>
+<meta name="description" content="海角千万原创免费观看视频聚合原创短剧与影像作品，提供在线播放、分类筛选、创作者档案与观后点评，支持多端自适应观看。">
+<meta name="keywords" content="海角千万原创免费观看视频,原创短剧在线播放,海角社区精选">
+<link rel="canonical" href="https://www.haijiao-original.example/">
+<meta property="og:title" content="海角千万原创免费观看视频_原创短剧在线播放_海角社区精选">
+<meta property="og:description" content="海角千万原创免费观看视频聚合原创短剧与影像作品，提供在线播放、分类筛选与创作者档案。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#141d2b;
+  --ink-2:#33415c;
+  --muted:#67748d;
+  --line:#dde4ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --brand:#1d5fd6;
+  --brand-d:#134196;
+  --accent:#ff6a3d;
+  --accent-s:#ffece4;
+  --ok:#12876f;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(20,29,43,.08);
+  --shadow-h:0 14px 40px rgba(20,29,43,.16);
+  --max:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-d);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(100% - 2rem,var(--max));margin-inline:auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--ink)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#5b9bff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(29,95,214,.32);
+}
+.logo small{display:block;font-size:.68rem;color:var(--muted);font-weight:500;letter-spacing:2px}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;cursor:pointer;color:var(--ink);font-size:.9rem;
+}
+.nav{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.92rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eaf1ff;color:var(--brand-d);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 480px at 12% -10%,rgba(91,155,255,.55),transparent 60%),
+    radial-gradient(700px 420px at 92% 110%,rgba(255,106,61,.42),transparent 62%),
+    linear-gradient(150deg,#101827 0%,#1b2b4a 52%,#14213a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:52px 52px;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:clamp(2.6rem,6vw,4.6rem) 0}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;margin:0 0 1rem;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffb39b}
+.hero p{color:#cdd9ee;font-size:clamp(.95rem,1.8vw,1.05rem);margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:600;font-size:.94rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(255,106,61,.36)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,106,61,.46);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-figure{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:22px;padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-figure img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-figure figcaption{font-size:.8rem;color:#c6d3ea;margin-top:.7rem;line-height:1.6}
+
+/* ===== Stats ===== */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+  border-radius:var(--radius);overflow:hidden;margin-top:-2.4rem;position:relative;z-index:2;box-shadow:var(--shadow);
+}
+.stat{background:var(--card);padding:1.15rem 1.2rem}
+.stat b{display:block;font-size:clamp(1.25rem,2.6vw,1.6rem);color:var(--brand-d);letter-spacing:.5px}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.section-head{margin-bottom:1.6rem;max-width:62ch}
+.section-head .tag{
+  display:inline-block;font-size:.76rem;letter-spacing:2px;color:var(--brand-d);
+  background:#e7efff;border-radius:999px;padding:.2rem .7rem;margin-bottom:.6rem;font-weight:600;
+}
+h2{font-size:clamp(1.3rem,3vw,1.9rem);margin:0 0 .6rem;letter-spacing:.4px;font-weight:800}
+h3{font-size:1.08rem;margin:0 0 .45rem;font-weight:700}
+.lead{color:var(--ink-2);margin:0}
+
+/* ===== Filter ===== */
+.toolbar{
+  display:flex;gap:1rem;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1.1rem;margin-bottom:1.4rem;box-shadow:var(--shadow);
+}
+.search-box{position:relative;flex:1 1 260px;min-width:200px}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.3rem;border-radius:999px;border:1px solid var(--line);
+  background:#f8fbff;font-size:.92rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#93a1b8}
+.search-box .ico{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.9rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-d)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-note{font-size:.85rem;color:var(--muted);min-height:1.4em;margin-bottom:.6rem}
+
+/* ===== Cards ===== */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-h);border-color:#c7d8f7}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(20,29,43,.78);color:#fff;
+  font-size:.72rem;padding:.16rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.badge.hot{background:var(--accent)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-meta{display:flex;gap:.75rem;flex-wrap:wrap;font-size:.78rem;color:var(--muted)}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1}
+.card-tags{display:flex;gap:.35rem;flex-wrap:wrap}
+.mini-tag{font-size:.74rem;color:var(--brand-d);background:#eaf1ff;border-radius:6px;padding:.1rem .5rem}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.3rem;border-top:1px dashed var(--line)}
+.act{display:flex;gap:.4rem;align-items:center}
+.icon-btn{
+  background:#f4f7fb;border:1px solid var(--line);border-radius:999px;padding:.28rem .65rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{background:#e7efff;border-color:#bcd0f5;color:var(--brand-d)}
+.icon-btn.liked{background:#ffece4;border-color:#ffbda6;color:#c9421c}
+.icon-btn.saved{background:#e6f7f2;border-color:#a9e0d2;color:var(--ok)}
+.link-btn{background:none;border:none;padding:0;color:var(--brand-d);font-size:.82rem;cursor:pointer;text-decoration:underline}
+
+/* ===== Editorial ===== */
+.editorial{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem;box-shadow:var(--shadow)}
+.panel h3{margin-top:0}
+.panel p{color:var(--ink-2);margin:0 0 .8rem;font-size:.94rem}
+.panel img{border-radius:12px;margin-bottom:1rem}
+.list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.92rem;color:var(--ink-2)}
+.list li::before{
+  content:"";width:9px;height:9px;border-radius:50%;flex:none;margin-top:.55rem;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* ===== Timeline ===== */
+.timeline{border-left:2px solid var(--line);margin-left:.5rem;padding-left:1.3rem;display:grid;gap:1.2rem}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-1.72rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item time{font-size:.78rem;color:var(--muted);letter-spacing:.5px}
+.tl-item h4{margin:.15rem 0 .25rem;font-size:1rem}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* ===== Creators ===== */
+.creators{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.creator{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  text-align:center;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.creator:hover{transform:translateY(-4px);box-shadow:var(--shadow-h)}
+.creator img{width:76px;height:76px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;border:3px solid #eaf1ff}
+.creator h3{margin-bottom:.15rem;font-size:1rem}
+.creator .role{font-size:.78rem;color:var(--muted);display:block;margin-bottom:.6rem}
+.creator p{font-size:.87rem;color:var(--ink-2);margin:0 0 .8rem}
+.creator .icon-btn{width:100%;justify-content:center}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem;max-width:60rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details[open]{border-color:#bcd0f5;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:600;font-size:.95rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700;font-size:1rem;transition:transform .2s}
+details[open] summary::after{content:"－"}
+details p{margin:0;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.92rem}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(135deg,#12233f,#1b3a6d 55%,#264f8c);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.5rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.4rem}
+.cta p{color:#c9d8ef;margin:0;font-size:.95rem}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+
+/* ===== Footer ===== */
+.site-footer{background:#0f1726;color:#a9b8d0;padding:2.6rem 0 1.4rem;margin-top:2.4rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.87rem}
+.site-footer a{color:#c3d2ea}
+.site-footer a:hover{color:#fff}
+.footer-logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:700;margin-bottom:.7rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* ===== Floating ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(29,95,214,.4);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-d)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,16px);
+  background:rgba(15,23,38,.94);color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.87rem;z-index:90;opacity:0;visibility:hidden;transition:all .28s;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ===== Modal ===== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,20,34,.62);z-index:100;
+  display:grid;place-items:center;padding:1rem;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.32);transform:translateY(12px);transition:transform .25s;
+  max-height:86vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin:0 0 .5rem;font-size:1.1rem}
+.modal p{font-size:.9rem;color:var(--ink-2);margin:0 0 1rem}
+.modal .close{position:absolute;top:.9rem;right:1rem;background:none;border:none;font-size:1.2rem;cursor:pointer;color:var(--muted)}
+.modal-wrap{position:relative}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .editorial{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{
+    position:absolute;left:1rem;right:1rem;top:100%;z-index:70;
+    flex-direction:column;align-items:stretch;background:#fff;border:1px solid var(--line);
+    border-radius:14px;box-shadow:var(--shadow-h);padding:.6rem;
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .9rem;border-radius:10px}
+  .header-inner{position:relative}
+  .stats{margin-top:1.2rem}
+  .grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-figure{padding:.7rem}
+  .to-top{width:42px;height:42px}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero h1{font-size:1.55rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"海角千万原创免费观看视频",
+  "url":"https://www.haijiao-original.example/",
+  "description":"海角千万原创免费观看视频聚合原创短剧与影像作品，提供在线播放、分类筛选、创作者档案与观后点评。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"海角原创影像",
+    "logo":"https://www.haijiao-original.example/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.haijiao-original.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"海角千万原创免费观看视频是否需要注册？","acceptedAnswer":{"@type":"Answer","text":"常规剧集可直接在线观看，注册后可同步收藏与点赞记录，便于后续继续观看。"}},
+    {"@type":"Question","name":"原创短剧的更新频率如何？","acceptedAnswer":{"@type":"Answer","text":"平台每周集中上线一批短剧与纪录影像，热门系列按集更新并在栏目首页标注最新进度。"}},
+    {"@type":"Question","name":"如何在手机上获得更好的观看体验？","acceptedAnswer":{"@type":"Answer","text":"页面采用流式布局与弹性图片，横屏观看时可自动铺满播放区域，弱网环境下建议先切换清晰度。"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="海角千万原创免费观看视频 首页">
+      <span class="logo-mark" aria-hidden="true">海</span>
+      <span>海角千万原创免费观看视频<small>ORIGINAL VIDEO HUB</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页面导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#works">原创剧集</a>
+      <a href="#story">内容解析</a>
+      <a href="#updates">动态资讯</a>
+      <a href="#creators">创作者</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">海角千万原创免费观看视频，把<em>原创影像</em>送到每一块屏幕</h1>
+        <p>这里汇集海角社区持续产出的原创短剧、人物纪录与生活影像。无需复杂步骤即可在海角千万原创免费观看视频栏目中浏览预览、按题材筛选，从第一集追到收官，随时接上进度。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">进入原创剧集列表</a>
+          <a class="btn btn-ghost" href="#creators">认识创作者团队</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="影棚内工作人员调整摄影机与灯光，准备拍摄海角原创短剧场景" loading="eager" width="900" height="563">
+        <figcaption>海角原创影像制作现场：小成本、快节奏、强故事的短剧拍摄，已成为平台最稳定的内容来源。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" role="list" aria-label="平台内容数据">
+      <div class="stat" role="listitem"><b>1,280+</b><span>原创短剧与影像条目</span></div>
+      <div class="stat" role="listitem"><b>46</b><span>稳定更新中的系列</span></div>
+      <div class="stat" role="listitem"><b>9</b><span>覆盖题材分类</span></div>
+      <div class="stat" role="listitem"><b>3.2 分钟</b><span>平均单集观看时长</span></div>
+    </div>
+  </div>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">原创剧集</span>
+        <h2 id="worksTitle">海角千万原创免费观看视频精选剧集</h2>
+        <p class="lead">按题材与更新状态自由筛选，点击卡片下方的按钮即可完成点赞、收藏或复制本页链接。所有条目均来自海角原创片单，支持在线预览与简介阅读。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索原创剧集</label>
+          <input id="searchInput" type="search" placeholder="搜索剧名、题材或关键词，如：夜班、纪录" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="题材筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="drama" type="button">都市短剧</button>
+          <button class="chip" data-cat="doc" type="button">人物纪录</button>
+          <button class="chip" data-cat="life" type="button">生活影像</button>
+          <button class="chip" data-cat="suspense" type="button">悬疑反转</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite"></p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="drama" data-keywords="夜班便利店 都市 短剧">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="深夜便利店窗内的灯光与收银台，都市短剧夜班便利店场景" loading="lazy" width="700" height="438">
+            <span class="badge hot">热播</span>
+          </div>
+          <div class="card-body">
+            <h3>夜班便利店</h3>
+            <div class="card-meta"><span>都市短剧</span><span>共 12 集</span><span>更新至第 12 集</span></div>
+            <p>凌晨三点的便利店，是城市情绪的临时收纳箱。十二位夜班店员、十二段没有对白也能读懂的心事，短剧用极简镜头还原夜归人的微小坚持。</p>
+            <div class="card-tags"><span class="mini-tag">夜班</span><span class="mini-tag">城市情绪</span></div>
+            <div class="card-foot">
+              <div class="act">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="like-num">1862</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+              <button class="link-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keywords="老巷里 手艺人 纪录">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1416339306562-f3d12fefd36f?auto=format&fit=crop&w=700&q=70" alt="老巷里手艺人工作的木工台，人物纪录短片场景" loading="lazy" width="700" height="438">
+            <span class="badge">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>老巷里的手艺人</h3>
+            <div class="card-meta"><span>人物纪录</span><span>共 8 集</span><span>连载中</span></div>
+            <p>跟拍四位仍在使用老工具的匠人，记录他们如何在新城区与旧街巷之间找到位置。影像节奏克制，把时间留给手上的动作与脸上的沉默。</p>
+            <div class="card-tags"><span class="mini-tag">手艺人</span><span class="mini-tag">纪实</span></div>
+            <div class="card-foot">
+              <div class="act">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="like-num">1437</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+              <button class="link-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="suspense" data-keywords="第七封信 悬疑 反转">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="昏黄灯光下桌面上的旧信件，悬疑短剧第七封信画面" loading="lazy" width="700" height="438">
+            <span class="badge hot">高分</span>
+          </div>
+          <div class="card-body">
+            <h3>第七封信</h3>
+            <div class="card-meta"><span>悬疑反转</span><span>共 6 集</span><span>已完结</span></div>
+            <p>一封寄错地址的信，牵出一段被改写的童年。每集结尾都留一个钩子，反转不靠血腥，靠的是人物动机的层层剥开，适合一口气追完。</p>
+            <div class="card-tags"><span class="mini-tag">悬疑</span><span class="mini-tag">反转</span></div>
+            <div class="card-foot">
+              <div class="act">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="like-num">2210</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+              <button class="link-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-keywords="早市第一笼 烟火气 生活">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1513704519535-f1b2aa6ff6a5?auto=format&fit=crop&w=700&q=70" alt="清晨早市蒸笼冒出的热气与摊主身影，生活影像短片场景" loading="lazy" width="700" height="438">
+            <span class="badge">生活</span>
+          </div>
+          <div class="card-body">
+            <h3>早市第一笼</h3>
+            <div class="card-meta"><span>生活影像</span><span>共 10 集</span><span>更新至第 7 集</span></div>
+            <p>天没亮就升起的蒸汽，是最真实的人间烟火。镜头跟着一对夫妻摊主，从和面、上笼到收摊清点，慢下来的生活影像反而最有力量。</p>
+            <div class="card-tags"><span class="mini-tag">烟火气</span><span class="mini-tag">市井</span></div>
+            <div class="card-foot">
+              <div class="act">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="like-num">986</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+              <button class="link-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama" data-keywords="天台种植计划 都市 短剧">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=70" alt="城市天台上的绿植与围栏，都市短剧天台种植计划场景" loading="lazy" width="700" height="438">
+            <span class="badge">新上线</span>
+          </div>
+          <div class="card-body">
+            <h3>天台种植计划</h3>
+            <div class="card-meta"><span>都市短剧</span><span>共 9 集</span><span>更新至第 5 集</span></div>
+            <p>三个陌生租客因为一块天台菜地变成邻居。没有狗血冲突，只有浇水、抢阳光和分摊肥料的小摩擦，讲的是城市里难得的松口气。</p>
+            <div class="card-tags"><span class="mini-tag">都市</span><span class="mini-tag">治愈</span></div>
+            <div class="card-foot">
+              <div class="act">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="like-num">734</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+              <button class="link-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keywords="一镜到底 快递员 纪录">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=700&q=70" alt="快递员骑着电动车穿过居民楼间的小路，纪录短片画面" loading="lazy" width="700" height="438">
+            <span class="badge">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>一镜到底的快递员</h3>
+            <div class="card-meta"><span>人物纪录</span><span>共 5 集</span><span>已完结</span></div>
+            <p>用长镜头跟随一位快递员跑完半天的派送路线，电梯、楼道、签收单构成完整的城市切片。看完会对一句“您的快递到了”多一层理解。</p>
+            <div class="card-tags"><span class="mini-tag">长镜头</span><span class="mini-tag">城市切片</span></div>
+            <div class="card-foot">
+              <div class="act">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="like-num">1104</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+              <button class="link-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="suspense" data-keywords="回声公寓 悬疑 短剧">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70" alt="老旧公寓走廊尽头的门与昏黄壁灯，悬疑短剧回声公寓场景" loading="lazy" width="700" height="438">
+            <span class="badge">连载中</span>
+          </div>
+          <div class="card-body">
+            <h3>回声公寓</h3>
+            <div class="card-meta"><span>悬疑反转</span><span>共 11 集</span><span>更新至第 9 集</span></div>
+            <p>一栋每层结构完全相同的公寓，住进去的人开始听见自己的回声。剧集把线索藏在门牌号与走廊灯的闪烁里，适合截图慢慢找细节。</p>
+            <div class="card-tags"><span class="mini-tag">解谜</span><span class="mini-tag">细节控</span></div>
+            <div class="card-foot">
+              <div class="act">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="like-num">1578</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+              <button class="link-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-keywords="骑行到海边 旅行 影像">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502744688674-c619d1586c9e?auto=format&fit=crop&w=700&q=70" alt="骑行者在海边公路停留，海面反光，旅行生活影像场景" loading="lazy" width="700" height="438">
+            <span class="badge">生活</span>
+          </div>
+          <div class="card-body">
+            <h3>骑行到海边</h3>
+            <div class="card-meta"><span>生活影像</span><span>共 7 集</span><span>连载中</span></div>
+            <p>三个下班后突然决定出发的年轻人，用周末两天骑到海边。剧集保留了迷路、爆胎和临时改道，一句“走错也是路线”成为弹幕里被反复刷到的话。</p>
+            <div class="card-tags"><span class="mini-tag">骑行</span><span class="mini-tag">周末出发</span></div>
+            <div class="card-foot">
+              <div class="act">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="like-num">892</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+              <button class="link-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="filter-note" id="emptyNote" hidden>没有找到匹配的条目，换个关键词试试，或切回“全部”查看完整片单。</p>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">内容解析</span>
+        <h2 id="storyTitle">为什么海角千万原创免费观看视频值得反复打开</h2>
+        <p class="lead">原创内容的价值不在时长，而在是否真的讲清楚了一件事。我们把平台长期观察到的做法整理成三条经验，供新观众和创作者参考。</p>
+      </div>
+
+      <div class="editorial">
+        <div class="panel">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="影院银幕与观众背影，象征原创影像观看体验" loading="lazy" width="800" height="500">
+          <h3>第一，选题来自生活缝隙而不是热点榜单</h3>
+          <p>海角原创剧集大多从一个具体职业、一段具体情绪出发：便利店的夜班、天台的一小块菜地、早市升腾的蒸汽。题材不追热搜，却因为真实细节而更容易被记住，这也是海角千万原创免费观看视频栏目持续更新的底气。</p>
+          <p>这种做法让创作者不必为流量焦虑，观众也不必在大量重复内容中挑选。你看到的是有人真的花时间拍下来的东西。</p>
+        </div>
+        <div class="panel">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="桌面上的剪辑设备与显示器，展示原创内容后期制作流程" loading="lazy" width="800" height="500">
+          <h3>第二，短集数降低观看门槛，长线更新维持追更感</h3>
+          <ul class="list">
+            <li>单集普遍控制在三到六分钟，通勤、午休、睡前都能完整看完一集。</li>
+            <li>系列总集数多在五到十二集之间，既保留故事完整性，也避免拖沓。</li>
+            <li>更新节奏固定，页面上会标注“更新至第几集”，追更不必反复猜测。</li>
+            <li>剧情钩子放在结尾而非开头，鼓励观众自然看完每一集。</li>
+          </ul>
+          <p>对观众来说，这是最舒服的节奏；对创作者来说，有限的集数也让预算更容易集中在关键场景上。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="updates" aria-labelledby="updatesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">动态资讯</span>
+        <h2 id="updatesTitle">原创片单最新动态与更新记录</h2>
+        <p class="lead">栏目每周整理一批上线与完结信息，方便你在海角千万原创免费观看视频条目中快速定位想看的内容。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-12-02">2026 年 12 月 2 日</time>
+          <h4>《夜班便利店》正式收官</h4>
+          <p>十二集全部上线，最后一集把前面所有零散对话串成一条完整情绪线，页面点赞数在收官当晚突破一千八百次。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h4>《回声公寓》更新至第九集</h4>
+          <p>本集首次完整交代公寓楼层结构，走廊灯闪烁的次数被观众发现与门牌号有关，讨论区出现大量截图解析。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-19">2026 年 11 月 19 日</time>
+          <h4>人物纪录单元新增两部作品</h4>
+          <p>《老巷里的手艺人》与《一镜到底的快递员》同期上线，拍摄周期各超过两个月，均采用现场同期声。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-10">2026 年 11 月 10 日</time>
+          <h4>页面增加题材标签筛选</h4>
+          <p>本栏目支持按都市短剧、人物纪录、生活影像、悬疑反转四类筛选，也可直接在搜索框输入剧名关键词定位条目。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-28">2026 年 10 月 28 日</time>
+          <h4>《早市第一笼》生活影像系列开拍</h4>
+          <p>摄制组在三个不同城市早市蹲点两周，最终剪出十集内容，重点保留摊主与熟客之间自然发生的对话。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="creators" aria-labelledby="creatorsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">创作者</span>
+        <h2 id="creatorsTitle">海角原创影像的创作者档案</h2>
+        <p class="lead">每一部作品背后都有具体的人。点击卡片上的按钮可以查看创作者简介与代表作品信息。</p>
+      </div>
+      <div class="creators">
+        <article class="creator">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="人物纪录导演陈默的工作照，侧脸与自然光" loading="lazy" width="200" height="200">
+          <h3>陈默</h3>
+          <span class="role">人物纪录 · 导演</span>
+          <p>专注城市职业人群纪录，习惯用固定机位等待自然发生，代表作《一镜到底的快递员》。</p>
+          <button class="icon-btn author-btn" type="button" data-author="陈默">查看简介</button>
+        </article>
+        <article class="creator">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="都市短剧编剧林映的肖像照，室内暖光" loading="lazy" width="200" height="200">
+          <h3>林映</h3>
+          <span class="role">都市短剧 · 编剧</span>
+          <p>擅长写没有反派的小故事，把冲突放在生活细节里，代表作《夜班便利店》。</p>
+          <button class="icon-btn author-btn" type="button" data-author="林映">查看简介</button>
+        </article>
+        <article class="creator">
+          <img src="https://images.unsplash.com/photo-1531891437562-4301cf35b7e4?auto=format&fit=crop&w=200&q=70" alt="悬疑短剧摄影师周行的工作肖像，暗调光线" loading="lazy" width="200" height="200">
+          <h3>周行</h3>
+          <span class="role">悬疑反转 · 摄影</span>
+          <p>偏爱低照度与长焦压缩空间，把线索藏进构图边缘，代表作《回声公寓》。</p>
+          <button class="icon-btn author-btn" type="button" data-author="周行">查看简介</button>
+        </article>
+        <article class="creator">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=200&q=70" alt="生活影像导演许知夏的肖像，户外自然光" loading="lazy" width="200" height="200">
+          <h3>许知夏</h3>
+          <span class="role">生活影像 · 导演</span>
+          <p>记录市井烟火与周末出走，坚持不加旁白，让环境声自己说话，代表作《早市第一笼》。</p>
+          <button class="icon-btn author-btn" type="button" data-author="许知夏">查看简介</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">有故事想拍下来？加入原创投稿计划</h2>
+          <p>如果你也有一部短片、一组生活影像或一个还在打磨的剧本，欢迎通过投稿入口联系我们。平台会提供后期支持与发布通道，让好内容被更多人看到。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="submitBtn" type="button">打开投稿入口</button>
+          <a class="btn btn-ghost" href="#works">先看看片单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于观看与使用的几个疑问</h2>
+        <p class="lead">以下为观众最常问到的问题，展开即可查看解答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>海角千万原创免费观看视频是否需要注册账号？</summary>
+          <p>常规剧集可以直接在海角千万原创免费观看视频栏目中在线预览与浏览简介。注册后可以同步点赞与收藏记录，下次回来更容易找到上次看到的位置。</p>
+        </details>
+        <details>
+          <summary>原创短剧的更新频率是怎样的？</summary>
+          <p>平台每周集中上线一批新内容，热门系列按集更新，页面上会标注“更新至第几集”。完结的作品会保留完整目录，方便一次追完。</p>
+        </details>
+        <details>
+          <summary>在手机上观看会卡顿吗？</summary>
+          <p>页面采用响应式布局与弹性图片，并按屏幕宽度调整播放区域。弱网环境下建议先切换清晰度，或切换到稳定网络后再观看高码率版本。</p>
+        </details>
+        <details>
+          <summary>如何找到自己喜欢的那一类内容？</summary>
+          <p>可以使用页面上的题材筛选按钮，也可以直接在搜索框输入剧名、题材或关键词。筛选与搜索会同时生效，结果会实时更新。</p>
+        </details>
+        <details>
+          <summary>可以投稿自己的原创影像吗？</summary>
+          <p>可以。点击页面中的投稿入口即可查看投稿要求。平台欢迎短剧、纪录、生活影像等方向的原创作品，会尽量提供后期与发布支持。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">海</span>海角千万原创免费观看视频</div>
+        <p>专注原创短剧与生活影像的展示栏目，持续更新、持续打磨，让真实的故事被更多人看到。</p>
+        <p>当前资料整理时间：2026 年 12 月 3 日。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#works">原创剧集</a></li>
+          <li><a href="#story">内容解析</a></li>
+          <li><a href="#updates">动态资讯</a></li>
+          <li><a href="#creators">创作者档案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材分类</h4>
+        <ul>
+          <li><a href="#works">都市短剧</a></li>
+          <li><a href="#works">人物纪录</a></li>
+          <li><a href="#works">生活影像</a></li>
+          <li><a href="#works">悬疑反转</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+          <li><a href="#works">浏览完整片单</a></li>
+          <li><a href="#top">原创投稿说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角原创影像 · 海角千万原创免费观看视频栏目</span>
+      <span>内容为原创作品展示与介绍，观看体验以实际页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal modal-wrap">
+    <button class="close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.matchMedia('(max-width:768px)').matches){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all' || card.dataset.cat === activeCat);
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var kwOk = (!kw || text.indexOf(kw) > -1);
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyNote.hidden = shown !== 0;
+    var catLabel = activeCat === 'all' ? '全部题材' : (chips.filter(function(c){return c.dataset.cat===activeCat;})[0] || {}).textContent;
+    filterNote.textContent = '当前筛选：' + catLabel + (kw ? ' · 关键词“' + searchInput.value.trim() + '”' : '') + '，共 ' + shown + ' 部原创作品。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+  applyFilter();
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，感谢支持原创影像' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，可在个人片单查看' : '已移出收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var card = copyBtn.closest('.card');
+      var title = card.querySelector('h3').textContent;
+      var url = location.href.split('#')[0] + '#works';
+      var done = function(){ showToast('已复制《' + title + '》的栏目链接'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  var authorInfo = {
+    '陈默': '<p>纪录片导演，长期跟拍城市中的普通劳动者。《一镜到底的快递员》采用连续长镜头拍摄，全片保留现场同期声，希望观众能听见派送路上的真实环境。</p><p>拍摄理念：先成为一个耐心的观察者，再考虑摄影机放在哪里。</p>',
+    '林映': '<p>都市短剧编剧，擅长把日常琐事写成有情绪起伏的小故事。《夜班便利店》十二集剧本来自她对夜间值班人员的长期访谈。</p><p>写作理念：不写反派，也能写出冲突。</p>',
+    '周行': '<p>悬疑短剧摄影师，喜欢用低照度与长焦构图制造心理压迫感。《回声公寓》中的楼层结构线索，大多藏在画面边缘的构图里。</p><p>拍摄理念：线索不必被看见，但必须真实存在于场景中。</p>',
+    '许知夏': '<p>生活影像导演，坚持不加旁白、不用配乐堆情绪。《早市第一笼》里蒸汽与人声的交叠，全部来自现场录制。</p><p>拍摄理念：让环境声自己讲故事。</p>'
+  };
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.dataset.author;
+      openModal(name + ' · 创作者简介', authorInfo[name] || '<p>暂无更多资料。</p>');
+    });
+  });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('原创投稿入口',
+      '<p>欢迎提交你的原创短剧、人物纪录或生活影像。请准备以下信息后通过栏目邮箱联系我们：</p>' +
+      '<p>1、作品名称与题材分类；2、预计集数与单集时长；3、主创名单与联系方式；4、三分钟以内的试看片段链接。</p>' +
+      '<p>审核周期约为七个工作日，通过后会由编辑协助完成上线前的信息整理与简介撰写。</p>');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+          </html>
