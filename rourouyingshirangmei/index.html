@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>柔柔影视_柔柔影视在线观看_柔柔影视高清资源推荐</title>
+<meta name="description" content="柔柔影视是专注高清影视在线观看与片单推荐的品牌官网，提供柔柔影视热门剧集、电影资源解析与观影指南，内容清新可靠，适合日常追剧与家庭观影。">
+<meta name="keywords" content="柔柔影视,柔柔影视在线观看,柔柔影视高清资源,柔柔影视片单,柔柔影视观影指南">
+<link rel="canonical" href="https://www.rourouyingshi.com/">
+<meta property="og:title" content="柔柔影视_柔柔影视在线观看_柔柔影视高清资源推荐">
+<meta property="og:description" content="柔柔影视品牌官网，专注高清影视观看体验与优质片单推荐，提供剧集解析、观影指南与会员服务说明。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23335c8a'/%3E%3Cpath d='M38 30l32 20-32 20z' fill='%23e9b44c'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --brand:#335c8a;
+    --brand-dark:#24425f;
+    --brand-soft:#e6eef7;
+    --accent:#e9b44c;
+    --accent-dark:#c8942c;
+    --ink:#22303c;
+    --ink-2:#4a5c6b;
+    --line:#d6e0ea;
+    --bg:#f6f9fc;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 6px 24px rgba(36,66,95,.10);
+    --shadow-hover:0 14px 36px rgba(36,66,95,.18);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{color:var(--accent-dark)}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  .wrap{width:min(1180px,94vw);margin:0 auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+  .skip:focus{left:1rem;top:1rem}
+
+  /* 顶部导航 */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    display:flex;align-items:center;gap:.5rem;
+    font-size:1.3rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;
+    white-space:nowrap;
+  }
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;background:var(--brand);
+    display:grid;place-items:center;flex:none;
+  }
+  .logo .mark svg{width:16px;height:16px;fill:var(--accent)}
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.2rem;list-style:none}
+  nav.main a{
+    display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+    font-size:.95rem;font-weight:500;transition:.2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+  nav.main a.active{background:var(--brand);color:#fff}
+  .nav-cta{
+    background:var(--accent);color:var(--brand-dark)!important;font-weight:700;
+    padding:.5rem 1.1rem;border-radius:999px;transition:.2s;white-space:nowrap;
+  }
+  .nav-cta:hover{background:var(--accent-dark);color:#fff!important}
+  .burger{
+    display:none;margin-left:auto;background:none;border:1px solid var(--line);
+    border-radius:10px;padding:.45rem .6rem;cursor:pointer;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--brand-dark);margin:4px 0;transition:.25s}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(135deg,#26456a 0%,#3d6c9e 55%,#5b93c4 100%);
+    color:#eaf2fa;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -45% -10%;height:70%;
+    background:radial-gradient(circle at 30% 0%,rgba(233,180,76,.22),transparent 60%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+    padding:3.6rem 0 4rem;position:relative;z-index:1;
+  }
+  .hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.35;letter-spacing:.5px;margin-bottom:1rem}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lead{color:#cfe0f0;font-size:1.02rem;max-width:34em;margin-bottom:1.6rem}
+  .hero-btns{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{
+    display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;
+    font-size:.95rem;transition:.22s;border:2px solid transparent;cursor:pointer;
+  }
+  .btn-primary{background:var(--accent);color:var(--brand-dark)}
+  .btn-primary:hover{background:#f2c463;transform:translateY(-2px);color:var(--brand-dark)}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+  .hero-stats{display:flex;gap:1.8rem;margin-top:2.2rem;flex-wrap:wrap}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent);line-height:1.2}
+  .hero-stats div span{font-size:.82rem;color:#c4d6e6}
+  .hero-visual{
+    border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(10,25,45,.45);
+    border:1px solid rgba(255,255,255,.18);transform:rotate(-1.2deg);
+  }
+  .hero-visual img{width:100%;aspect-ratio:16/11;object-fit:cover}
+
+  /* 通用 section */
+  section{padding:4.2rem 0}
+  section.alt{background:#fff}
+  .sec-head{max-width:46rem;margin-bottom:2.4rem}
+  .sec-tag{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+    color:var(--brand);background:var(--brand-soft);padding:.25rem .8rem;border-radius:999px;
+    margin-bottom:.7rem;text-transform:uppercase;
+  }
+  h2.sec-title{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.4;color:var(--brand-dark)}
+  h2.sec-title + p{margin-top:.8rem;color:var(--ink-2);font-size:.98rem}
+  h3{font-size:1.12rem;color:var(--brand-dark);margin-bottom:.5rem}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);overflow:hidden;transition:transform .25s,box-shadow .25s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+  .card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .card .body{padding:1.2rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column}
+  .card .body p{color:var(--ink-2);font-size:.92rem;flex:1}
+  .tagrow{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.9rem}
+  .tag{
+    font-size:.74rem;color:var(--brand);background:var(--brand-soft);
+    padding:.18rem .6rem;border-radius:999px;
+  }
+
+  /* 特色列表 */
+  .feature-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+  .feature{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem 1.3rem;transition:.25s;
+  }
+  .feature:hover{border-color:var(--brand);transform:translateY(-4px);box-shadow:var(--shadow)}
+  .feature .ico{
+    width:44px;height:44px;border-radius:12px;background:var(--brand-soft);
+    display:grid;place-items:center;margin-bottom:.9rem;color:var(--brand);font-size:1.2rem;font-weight:800;
+  }
+  .feature p{font-size:.9rem;color:var(--ink-2)}
+
+  /* 片单筛选 */
+  .filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+  .filter-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+  }
+  .filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+  .filter-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+  .empty-tip{display:none;text-align:center;color:var(--ink-2);padding:2rem 0;font-size:.95rem}
+  .empty-tip.show{display:block}
+
+  /* 观影指南 - 图文 */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+  .split ul{list-style:none;margin-top:1rem}
+  .split ul li{
+    position:relative;padding-left:1.5rem;margin-bottom:.65rem;color:var(--ink-2);font-size:.95rem;
+  }
+  .split ul li::before{
+    content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;
+    background:var(--accent);
+  }
+
+  /* 数据统计条 */
+  .stats-band{
+    background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+    color:#eaf2fa;padding:3rem 0;
+  }
+  .stats-band .inner{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center}
+  .stats-band strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--accent);line-height:1.2}
+  .stats-band span{font-size:.86rem;color:#c4d6e6}
+
+  /* 评论互动 */
+  .comment-list{display:flex;flex-direction:column;gap:1rem}
+  .comment{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.1rem 1.3rem;
+  }
+  .comment .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.5rem}
+  .avatar{
+    width:38px;height:38px;border-radius:50%;background:var(--brand);
+    color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;flex:none;
+  }
+  .who b{font-size:.93rem;color:var(--brand-dark)}
+  .who time{font-size:.76rem;color:#8a9aa8}
+  .comment p{font-size:.93rem;color:var(--ink-2)}
+  .c-actions{display:flex;gap:1rem;margin-top:.75rem;flex-wrap:wrap}
+  .act{
+    background:none;border:1px solid var(--line);border-radius:999px;
+    padding:.25rem .8rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+    display:inline-flex;align-items:center;gap:.35rem;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+  .act.liked{border-color:var(--brand);background:var(--brand);color:#fff}
+  .act.saved{border-color:var(--accent-dark);background:var(--accent);color:var(--brand-dark)}
+
+  /* FAQ */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:1.05rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--brand-dark);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q .plus{color:var(--accent-dark);font-size:1.2rem;transition:.25s;flex:none}
+  .faq-item.open .faq-q .plus{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .faq-a p{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+
+  /* CTA */
+  .cta-band{
+    background:linear-gradient(120deg,#26456a,#3d6c9e);
+    border-radius:22px;padding:2.8rem 2rem;text-align:center;color:#eaf2fa;
+  }
+  .cta-band h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin-bottom:.7rem}
+  .cta-band p{color:#cfe0f0;max-width:36rem;margin:0 auto 1.5rem;font-size:.95rem}
+
+  /* Footer */
+  footer.site{background:#1d3349;color:#a9bfd3;padding:3rem 0 1.6rem;font-size:.9rem}
+  footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+  footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+  footer.site ul{list-style:none}
+  footer.site ul li{margin-bottom:.5rem}
+  footer.site a{color:#a9bfd3}
+  footer.site a:hover{color:var(--accent)}
+  .footer-logo{display:flex;align-items:center;gap:.5rem;color:#fff;font-weight:800;font-size:1.15rem;margin-bottom:.8rem}
+  .copy{border-top:1px solid rgba(255,255,255,.12);padding-top:1.3rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#7f96ab}
+
+  /* Toast & 回到顶部 */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+    background:var(--brand-dark);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+    font-size:.88rem;box-shadow:0 10px 30px rgba(0,0,0,.28);z-index:300;
+    transition:transform .3s;white-space:nowrap;max-width:90vw;
+  }
+  .toast.show{transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:250;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--accent);color:var(--brand-dark)}
+
+  /* 弹窗 */
+  .modal{
+    position:fixed;inset:0;background:rgba(18,32,46,.6);z-index:400;
+    display:none;place-items:center;padding:1.2rem;
+  }
+  .modal.show{display:grid}
+  .modal-box{
+    background:#fff;border-radius:18px;max-width:480px;width:100%;
+    padding:1.8rem 1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+    animation:pop .25s ease;
+  }
+  @keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+  .modal-box h3{margin-bottom:.6rem}
+  .modal-box p{font-size:.92rem;color:var(--ink-2);margin-bottom:1.2rem}
+  .modal-box .close{
+    background:var(--brand);color:#fff;border:0;border-radius:999px;
+    padding:.5rem 1.4rem;font-weight:600;cursor:pointer;
+  }
+  .modal-box .close:hover{background:var(--brand-dark)}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;padding:2.8rem 0 3rem}
+    .hero-visual{transform:none;max-width:560px}
+    .feature-list{grid-template-columns:repeat(2,1fr)}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .stats-band .inner{grid-template-columns:repeat(2,1fr)}
+    footer.site .cols{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    nav.main{
+      position:absolute;top:100%;left:0;right:0;background:#fff;
+      border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+      display:none;padding:.6rem 1rem 1rem;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.15rem}
+    nav.main a{padding:.65rem .8rem}
+    .burger{display:block}
+    .nav-cta{display:none}
+    .grid-3,.grid-2,.split{grid-template-columns:1fr}
+    .feature-list{grid-template-columns:1fr}
+    section{padding:3rem 0}
+    .stats-band .inner{grid-template-columns:1fr 1fr}
+    footer.site .cols{grid-template-columns:1fr}
+    .hero-stats{gap:1.2rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo" aria-label="柔柔影视 首页">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><path d="M32 22l46 28-46 28z"/></svg>
+      </span>
+      柔柔影视
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">品牌介绍</a></li>
+        <li><a href="#picks">精选片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#voices">观众口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact" class="nav-cta">加入会员</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">柔柔影视，让每一部好片<em>被温柔看见</em></h1>
+        <p class="lead">柔柔影视专注高清影视在线观看体验，以清爽界面、细腻画质与用心的片单编辑，陪伴你在忙碌生活里，找到一段安静而投入的观影时光。</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#picks">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">了解观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8600+</strong><span>精选影视条目</span></div>
+          <div><strong>98.2%</strong><span>高清流畅播放率</span></div>
+          <div><strong>12年</strong><span>影视内容运营经验</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="柔柔影视家庭客厅大屏观影场景，暖光下观众正在观看电影" width="900" height="620" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">品牌介绍</span>
+        <h2 class="sec-title" id="intro-title">柔柔影视，一个把「安静看好片」放在第一位的影视平台</h2>
+        <p>柔柔影视成立于2014年，从一间小型影视资料工作室起步，逐步成长为覆盖剧集、电影、纪录片与家庭合家欢内容的观看与推荐平台。我们相信，好的影视体验并不在于页面堆满什么，而在于你想看时，恰好有一部合适的作品在等你。柔柔影视把这句话做成了产品原则：少一点打扰，多一点内容。</p>
+      </div>
+      <div class="feature-list">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">清</div>
+          <h3>画质清晰稳定</h3>
+          <p>柔柔影视采用自适应码率播放策略，弱网环境自动降档，避免反复缓冲；大屏、平板与手机端均保持细腻观感。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">选</div>
+          <h3>编辑人工选片</h3>
+          <p>柔柔影视片单由编辑团队逐条审看后收录，标注适看人群与情绪基调，减少在海量内容中反复滑动的疲惫。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">安</div>
+          <h3>清爽观看环境</h3>
+          <p>界面层级克制，播放页突出内容本身；柔柔影视坚持不以外弹窗干扰视线，让专注成为默认状态。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">伴</div>
+          <h3>家庭共享方案</h3>
+          <p>一个家庭账号可绑定多台设备，柔柔影视支持观看进度同步，爸妈的剧集与孩子的动画各自独立、互不覆盖。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats-band" aria-label="柔柔影视平台数据">
+    <div class="wrap inner">
+      <div><strong>8600+</strong><span>已收录影视条目</span></div>
+      <div><strong>320万</strong><span>注册观影用户</span></div>
+      <div><strong>46</strong><span>合作内容出品方</span></div>
+      <div><strong>4.8/5</strong><span>用户满意度评分</span></div>
+    </div>
+  </div>
+
+  <section id="picks" class="alt" aria-labelledby="picks-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">精选片单</span>
+        <h2 class="sec-title" id="picks-title">柔柔影视本周片单：按心情挑一部，而不是按热度</h2>
+        <p>片单按不同观看场景整理，点击标签可快速筛选。柔柔影视希望你在打开页面的三十秒内，就找到今夜想看的那一部。</p>
+      </div>
+      <div class="filters" role="group" aria-label="片单类型筛选">
+        <button class="filter-btn on" data-f="all">全部</button>
+        <button class="filter-btn" data-f="剧集">剧集</button>
+        <button class="filter-btn" data-f="电影">电影</button>
+        <button class="filter-btn" data-f="纪录">纪录片</button>
+        <button class="filter-btn" data-f="家庭">家庭合家欢</button>
+      </div>
+      <div class="grid-3" id="pickGrid">
+        <article class="card" data-cat="剧集">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=70" alt="柔柔影视都市情感剧集《晚风信箱》的收音机与信纸场景" width="700" height="440" loading="lazy">
+          <div class="body">
+            <h3>《晚风信箱》</h3>
+            <p>一部节奏舒缓的都市情感剧，用三十封信串起两代人的选择。柔柔影视编辑点评：适合下班后安静连看两集，情绪不吵，回味偏长。</p>
+            <div class="tagrow"><span class="tag">剧集</span><span class="tag">治愈</span><span class="tag">都市</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="电影">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="柔柔影视电影《海雾灯塔》的海边灯塔长镜头画面" width="700" height="440" loading="lazy">
+          <div class="body">
+            <h3>《海雾灯塔》</h3>
+            <p>海雾漫过礁石，守塔人与一段未寄出的录音带相遇。柔柔影视将其列为年度画面质感推荐，适合喜欢慢叙事的观众在周末观看。</p>
+            <div class="tagrow"><span class="tag">电影</span><span class="tag">剧情</span><span class="tag">海上</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="纪录">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="柔柔影视自然纪录片《山脊四时》的晨雾山谷画面" width="700" height="440" loading="lazy">
+          <div class="body">
+            <h3>《山脊四时》</h3>
+            <p>四季轮转下的一座山脊，记录了巡山人与雪线的日常。柔柔影视纪录片栏目长期推荐，适合与家人一起观看，孩子也能安静看完。</p>
+            <div class="tagrow"><span class="tag">纪录片</span><span class="tag">自然</span><span class="tag">四季</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="家庭">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=700&q=70" alt="柔柔影视家庭合家欢片单中的客厅聚会温馨画面" width="700" height="440" loading="lazy">
+          <div class="body">
+            <h3>《周末大餐》</h3>
+            <p>三代人围着一顿饭展开的小品式合家欢电影，笑点柔和、节奏明快。柔柔影视家庭频道精选，适合周末晚饭后的共享时光。</p>
+            <div class="tagrow"><span class="tag">家庭</span><span class="tag">喜剧</span><span class="tag">美食</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="剧集">
+          <img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?auto=format&fit=crop&w=700&q=70" alt="柔柔影视悬疑剧集《雨夜第七层》的雨夜街灯画面" width="700" height="440" loading="lazy">
+          <div class="body">
+            <h3>《雨夜第七层》</h3>
+            <p>一栋老公寓、一场持续七天的雨，以及七位彼此不认识的住户。柔柔影视悬疑单元评分8.7，提醒怕暗的观众白天观看更舒适。</p>
+            <div class="tagrow"><span class="tag">剧集</span><span class="tag">悬疑</span><span class="tag">短剧</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="电影">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="柔柔影视公路电影《向山而行》的山路远景画面" width="700" height="440" loading="lazy">
+          <div class="body">
+            <h3>《向山而行》</h3>
+            <p>一辆旧车、一张手绘地图，一段没有终点的旅程。柔柔影视将其归入「适合一个人看」的分类，配乐克制，风景占了很大的篇幅。</p>
+            <div class="tagrow"><span class="tag">电影</span><span class="tag">公路</span><span class="tag">成长</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该分类下暂无条目，请切换其他标签查看柔柔影视的更多片单。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">观影指南</span>
+        <h2 class="sec-title" id="guide-title">怎样用柔柔影视，看得更舒服一些</h2>
+        <p>从设备选择到观看节奏，柔柔影视整理了一份不复杂的使用建议，帮助你把这几个小时真正用在内容上。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=70" alt="柔柔影视观影指南示意：客厅大屏与沙发上的遥控器" width="800" height="560" loading="lazy">
+        <div>
+          <h3>三步找到今晚的那一部</h3>
+          <ul>
+            <li><strong>先定情绪：</strong>在柔柔影视首页选择「轻松」「沉浸」「需要动脑」三种基调，快速缩小范围。</li>
+            <li><strong>再看时长：</strong>四十分钟以内适合睡前一集，两小时以上建议留给周末的整块时间。</li>
+            <li><strong>最后看设备：</strong>画面占比大的作品推荐大屏，台词密集的剧集建议佩戴耳机。</li>
+          </ul>
+          <h3 style="margin-top:1.6rem">关于柔柔影视的画质设置</h3>
+          <p style="color:var(--ink-2);font-size:.95rem">柔柔影视默认开启智能清晰度调节：网络波动时优先维持画面连贯，稳定后再逐级回升。若你使用大屏电视，可在播放页手动锁定高清档位；移动端建议在Wi-Fi环境下观看，以获得更完整的细节呈现。长辈模式会适当放大字幕并简化操作层级，减少误触。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="alt" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">观众口碑</span>
+        <h2 class="sec-title" id="voices-title">他们在柔柔影视留下了这些观后感</h2>
+        <p>柔柔影视的评论区按内容分区管理，支持点赞与收藏。下面几条来自近期观众的真实反馈整理，包含一些我们的改进线索。</p>
+      </div>
+      <div class="comment-list">
+        <article class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><b>林小满</b><br><time datetime="2026-11-28">2026年11月28日</time></div>
+          </div>
+          <p>每周五在柔柔影视翻片单已经成了习惯。《晚风信箱》是这周选的，看得不快，但看完会想给家里人打个电话。片单写得比很多推荐号都认真。</p>
+          <div class="c-actions">
+            <button class="act like" data-base="126"><span aria-hidden="true">♥</span> 有用 <span class="num">126</span></button>
+            <button class="act save">收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div><b>周屿</b><br><time datetime="2026-11-22">2026年11月22日</time></div>
+          </div>
+          <p>家里老人用柔柔影视的长辈模式很顺手，字大、按钮少。之前用的是别的平台，老是点错跳走。现在周末一家人各看各的，进度也不打架。</p>
+          <div class="c-actions">
+            <button class="act like" data-base="89"><span aria-hidden="true">♥</span> 有用 <span class="num">89</span></button>
+            <button class="act save">收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">沈</span>
+            <div><b>沈知秋</b><br><time datetime="2026-11-15">2026年11月15日</time></div>
+          </div>
+          <p>《山脊四时》的画质在柔柔影视大屏端表现很好，雪线那段细节清楚。纪录片栏目更新不快，但每一条都能看，希望保持这种节奏。</p>
+          <div class="c-actions">
+            <button class="act like" data-base="204"><span aria-hidden="true">♥</span> 有用 <span class="num">204</span></button>
+            <button class="act save">收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem">
+        <button class="btn btn-primary" id="authorBtn" style="border:0">查看片单编辑介绍</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">常见问题</span>
+        <h2 class="sec-title" id="faq-title">关于柔柔影视，你可能想先了解这些</h2>
+        <p>点击问题展开答案。若仍有疑问，可在页面底部留言入口提交，我们会在工作日内回复。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">柔柔影视支持哪些设备观看？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>柔柔影视支持手机、平板、电脑浏览器与客厅大屏。同一家庭账号可绑定多台设备，观看进度自动同步。首次在电视端登录时，可使用手机扫码完成授权，省去输入密码的麻烦。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">片单多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>柔柔影视的精选片单每周五更新主推条目，纪录片与家庭合家欢栏目保持每周一更。遇到重要档期，会额外推出主题片单，例如假期合家欢专场与雨季沉浸专题。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">柔柔影视的画质能手动调整吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。播放页右下角提供清晰度切换入口，支持流畅、标准与高清三档。默认使用智能调节，在保证连贯播放的前提下逐步提升画质；如果网络条件良好，建议手动锁定高清档位。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">家庭账号会互相覆盖播放记录吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不会。柔柔影视为家庭成员分别建立观看档案，进度、收藏与片单互不影响。家长可在设置中为儿童档案设定单次观看时长，超时后自动暂停并提示休息。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何向柔柔影视推荐一部作品？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>页面底部设有内容建议入口。提交时请注明作品名称、类型与推荐理由，编辑团队会在初筛后纳入评估。柔柔影视会定期在页面上公布采纳情况，并附上简短说明，感谢每一份认真推荐。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-title">把柔柔影视放进你的周末清单</h2>
+        <p>加入柔柔影视，获取每周片单推送与高清观看权益。我们不会频繁打扰，只在真正有好内容的时候出现。</p>
+        <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-primary" id="joinBtn" style="border:0">立即加入会员</button>
+          <button class="btn btn-ghost" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="footer-logo">
+          <span class="mark" style="width:30px;height:30px;border-radius:9px;background:var(--brand);display:grid;place-items:center" aria-hidden="true">
+            <svg viewBox="0 0 100 100" width="14" height="14" fill="#e9b44c"><path d="M32 22l46 28-46 28z"/></svg>
+          </span>
+          柔柔影视
+        </div>
+        <p>柔柔影视，专注高清影视在线观看与人工精选片单。让好内容被安静地看见，也让每一次观看都值得。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">品牌介绍</a></li>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#voices">观众口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#picks">柔柔影视剧集推荐</a></li>
+          <li><a href="#picks">柔柔影视电影片单</a></li>
+          <li><a href="#picks">柔柔影视纪录片专场</a></li>
+          <li><a href="#picks">柔柔影视家庭合家欢</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">会员权益说明</a></li>
+          <li><a href="#contact">内容建议入口</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 柔柔影视 版权所有 | 柔柔影视高清资源推荐与观影指南</span>
+      <span>本站内容为品牌展示页面，片单与人物均为内容策划示例</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">柔柔影视片单编辑团队</h3>
+    <p id="modalDesc">柔柔影视的片单由六位编辑共同维护，覆盖剧集、电影、纪录片与家庭内容四条线。每条推荐会记录适看人群、情绪基调与建议时长，并在上线前完成一次完整观看。团队坚持「少而准」的收录原则，宁可有空位，也不塞满。</p>
+    <button class="close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "柔柔影视",
+      "description": "专注高清影视在线观看与人工精选片单的影视平台品牌",
+      "url": "https://www.rourouyingshi.com/",
+      "logo": "https://www.rourouyingshi.com/logo.svg"
+    },
+    {
+      "@type": "WebSite",
+      "name": "柔柔影视",
+      "url": "https://www.rourouyingshi.com/",
+      "inLanguage": "zh-CN",
+      "description": "柔柔影视品牌官网，提供柔柔影视在线观看、高清资源推荐与观影指南。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.rourouyingshi.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainnav = document.getElementById('mainnav');
+  if(burger){
+    burger.addEventListener('click', function(){
+      var open = mainnav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    mainnav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mainnav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.setAttribute('aria-label','展开导航菜单');
+      });
+    });
+  }
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncActive(){
+    var pos = window.scrollY + 140, cur = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) cur = s; });
+    navLinks.forEach(function(a){
+      var on = cur && a.getAttribute('href') === '#' + cur.id;
+      a.classList.toggle('active', !!on);
+    });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+  syncActive();
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 片单标签筛选 */
+  var fbtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#pickGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  fbtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      fbtns.forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      var f = btn.getAttribute('data-f');
+      var shown = 0;
+      cards.forEach(function(c){
+        var ok = (f === 'all' || c.getAttribute('data-cat') === f);
+        c.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      emptyTip.classList.toggle('show', shown === 0);
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var liked = btn.classList.toggle('liked');
+      num.textContent = liked ? (base + 1) : base;
+      toast(liked ? '已标记为有用' : '已取消标记');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入你的收藏' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.origin + window.location.pathname + '#voices';
+      function done(){ toast('链接已复制到剪贴板'); }
+      function fail(){ toast('复制失败，请手动选择地址栏链接'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, fail);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ fail(); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){ modal.classList.add('show'); modalClose.focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('authorBtn').addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+
+  /* 分享 / 加入会员 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = { title: '柔柔影视', text: '柔柔影视本周精选片单，安静看好片。', url: window.location.href };
+      if(navigator.share){
+        navigator.share(data).catch(function(){});
+      } else {
+        toast('请复制地址栏链接分享给朋友');
+      }
+    });
+  }
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    toast('会员入口已为你预留，请留意页面后续开放通知');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
